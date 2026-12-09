@@ -1,0 +1,388 @@
+{
+  "status": "PUBLISHED_MODEL_POINT_ESTIMATE_REPLAY_NOT_NEW_FIELD_DATA",
+  "source_doi": "10.1111/evo.14136",
+  "unit": "population-year fitted model",
+  "derived_from_table1_2_eq4": true,
+  "root_grid_search": "4000 sign-bracket intervals on [-0.1,0.1], 60 bisections; roots may be missed if tangent/no sign change",
+  "exploratory_UBA_centered_increase": 0.1,
+  "exploratory_GSD_window": [
+    -0.1,
+    0.1
+  ],
+  "units": "author-centered trait deviation divided by grand mean, not 10% of an observed individual",
+  "data": [
+    {
+      "cohort": "LM2006",
+      "observed_mean_total_pollen": 50.9,
+      "blossoms": 135,
+      "patches": 22,
+      "summed_delta_AIC": 2.6,
+      "mean_input_extra_10_seed": 0.16458793422095752,
+      "marginal_seed_per_pollen": 0.019289372784834908,
+      "baseline": {
+        "female_phase": 16.6877423330791,
+        "bisexual_phase": 31.500392308747937,
+        "total": 48.188134641827034,
+        "predicted_seed_set": 7.823523657114817
+      },
+      "UBA_increase_only": {
+        "female_phase": 19.651118391252094,
+        "bisexual_phase": 30.753382862798567,
+        "total": 50.40450125405066,
+        "predicted_seed_set": 7.868752853510968
+      },
+      "isopollen_roots": [],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        }
+      ]
+    },
+    {
+      "cohort": "LM2007",
+      "observed_mean_total_pollen": 39.5,
+      "blossoms": 196,
+      "patches": 33,
+      "summed_delta_AIC": -12.7,
+      "mean_input_extra_10_seed": 0.24585402909918042,
+      "marginal_seed_per_pollen": 0.02984472022749462,
+      "baseline": {
+        "female_phase": 11.318096296257169,
+        "bisexual_phase": 27.38512547190322,
+        "total": 38.70322176816039,
+        "predicted_seed_set": 7.580675494016553
+      },
+      "UBA_increase_only": {
+        "female_phase": 12.25506886392506,
+        "bisexual_phase": 27.632704033524607,
+        "total": 39.887772897449665,
+        "predicted_seed_set": 7.616345225130171
+      },
+      "isopollen_roots": [
+        {
+          "GSD": 0.041072589499481685,
+          "female_phase": 11.632203873060254,
+          "bisexual_phase": 27.071017895100145,
+          "total": 38.7032217681604,
+          "predicted_seed_set": 7.580675494016555,
+          "delta_female": 0.3141075768030852,
+          "delta_bisexual": -0.31410757680307455,
+          "delta_total": 7.105427357601002e-15
+        }
+      ],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        }
+      ]
+    },
+    {
+      "cohort": "PM2006",
+      "observed_mean_total_pollen": 7.45,
+      "blossoms": 211,
+      "patches": 32,
+      "summed_delta_AIC": 5.9,
+      "mean_input_extra_10_seed": 1.7968834202913744,
+      "marginal_seed_per_pollen": 0.3019554452292803,
+      "baseline": {
+        "female_phase": 1.2550102582435898,
+        "bisexual_phase": 4.137120440251392,
+        "total": 5.392130698494982,
+        "predicted_seed_set": 3.839786956467329
+      },
+      "UBA_increase_only": {
+        "female_phase": 1.408094217740223,
+        "bisexual_phase": 4.4727346496029305,
+        "total": 5.880828867343153,
+        "predicted_seed_set": 4.031890799959862
+      },
+      "isopollen_roots": [],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        }
+      ]
+    },
+    {
+      "cohort": "PM2007",
+      "observed_mean_total_pollen": 12.8,
+      "blossoms": 133,
+      "patches": 26,
+      "summed_delta_AIC": 0.2,
+      "mean_input_extra_10_seed": 1.0827680296185633,
+      "marginal_seed_per_pollen": 0.16228995655040523,
+      "baseline": {
+        "female_phase": 1.388493046942334,
+        "bisexual_phase": 6.2338866585247175,
+        "total": 7.6223797054670515,
+        "predicted_seed_set": 4.613796538431865
+      },
+      "UBA_increase_only": {
+        "female_phase": 1.8479164907893546,
+        "bisexual_phase": 5.562234967137882,
+        "total": 7.4101514579272365,
+        "predicted_seed_set": 4.550283798110035
+      },
+      "isopollen_roots": [
+        {
+          "GSD": 0.011197227274544627,
+          "female_phase": 1.970365178789226,
+          "bisexual_phase": 5.652014526677825,
+          "total": 7.6223797054670515,
+          "predicted_seed_set": 4.613796538431865,
+          "delta_female": 0.581872131846892,
+          "delta_bisexual": -0.5818721318468922,
+          "delta_total": 0
+        }
+      ],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        }
+      ]
+    },
+    {
+      "cohort": "PA2014",
+      "observed_mean_total_pollen": 19,
+      "blossoms": 99,
+      "patches": 17,
+      "summed_delta_AIC": 30,
+      "mean_input_extra_10_seed": 0.6855347314414928,
+      "marginal_seed_per_pollen": 0.09467268709746955,
+      "baseline": {
+        "female_phase": 3.7880081221182498,
+        "bisexual_phase": 5.053090316563868,
+        "total": 8.841098438682117,
+        "predicted_seed_set": 4.946076665869142
+      },
+      "UBA_increase_only": {
+        "female_phase": 3.0982989593825105,
+        "bisexual_phase": 4.636686524313411,
+        "total": 7.734985483695922,
+        "predicted_seed_set": 4.64676495909514
+      },
+      "isopollen_roots": [
+        {
+          "GSD": -0.06799203175294621,
+          "female_phase": 5.763935500480082,
+          "bisexual_phase": 3.0771629382020347,
+          "total": 8.841098438682117,
+          "predicted_seed_set": 4.946076665869142,
+          "delta_female": 1.9759273783618325,
+          "delta_bisexual": -1.975927378361833,
+          "delta_total": 0
+        },
+        {
+          "GSD": 0.07468719364169513,
+          "female_phase": 1.5666806729035596,
+          "bisexual_phase": 7.274417765778556,
+          "total": 8.841098438682115,
+          "predicted_seed_set": 4.946076665869142,
+          "delta_female": -2.22132744921469,
+          "delta_bisexual": 2.221327449214688,
+          "delta_total": -1.7763568394002505e-15
+        }
+      ],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 2
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 2
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 2
+        }
+      ]
+    },
+    {
+      "cohort": "PV2014",
+      "observed_mean_total_pollen": 37.1,
+      "blossoms": 59,
+      "patches": 20,
+      "summed_delta_AIC": -3.6,
+      "mean_input_extra_10_seed": 0.270604294450413,
+      "marginal_seed_per_pollen": 0.0331624904003268,
+      "baseline": {
+        "female_phase": 17.51233634605945,
+        "bisexual_phase": 11.245859314881844,
+        "total": 28.758195660941293,
+        "predicted_seed_set": 7.188635864122646
+      },
+      "UBA_increase_only": {
+        "female_phase": 20.96607314233153,
+        "bisexual_phase": 11.313537301697743,
+        "total": 32.279610444029274,
+        "predicted_seed_set": 7.3500123378937445
+      },
+      "isopollen_roots": [],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 1
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        }
+      ]
+    },
+    {
+      "cohort": "PV2015",
+      "observed_mean_total_pollen": 29.7,
+      "blossoms": 132,
+      "patches": 34,
+      "summed_delta_AIC": 6.7,
+      "mean_input_extra_10_seed": 0.3760014221160901,
+      "marginal_seed_per_pollen": 0.04777709201195041,
+      "baseline": {
+        "female_phase": 16.58418548130655,
+        "bisexual_phase": 10.804902863931257,
+        "total": 27.38908834523781,
+        "predicted_seed_set": 7.117034345892611
+      },
+      "UBA_increase_only": {
+        "female_phase": 20.929035348172683,
+        "bisexual_phase": 11.461573436660714,
+        "total": 32.3906087848334,
+        "predicted_seed_set": 7.354632918648946
+      },
+      "isopollen_roots": [],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        }
+      ]
+    },
+    {
+      "cohort": "HZ2015",
+      "observed_mean_total_pollen": 85.8,
+      "blossoms": 145,
+      "patches": 39,
+      "summed_delta_AIC": 6.5,
+      "mean_input_extra_10_seed": 0.06801915466011721,
+      "marginal_seed_per_pollen": 0.007532939682009563,
+      "baseline": {
+        "female_phase": 39.42198855029974,
+        "bisexual_phase": 32.459722075863795,
+        "total": 71.88171062616354,
+        "predicted_seed_set": 8.175799726542765
+      },
+      "UBA_increase_only": {
+        "female_phase": 48.99162347855755,
+        "bisexual_phase": 31.155786798423712,
+        "total": 80.14741027698126,
+        "predicted_seed_set": 8.253752543779243
+      },
+      "isopollen_roots": [],
+      "sensitivity": [
+        {
+          "UBA": 0.05,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.1,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        },
+        {
+          "UBA": 0.15,
+          "GSD_window": 0.1,
+          "n_roots": 0
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "blossoms": 1110,
+    "patch_year_count": 223,
+    "conditional_saturation_gain_ratio": 26.41731478831463,
+    "marginal_gain_ratio": 40.08467583384759,
+    "cohorts_with_isopollen_root": 3,
+    "cohorts_with_isopollen_root_and_positive_author_summed_delta_AIC": 2,
+    "cohorts_with_isopollen_root_and_author_summed_delta_AIC_gt_2": 1
+  },
+  "caveats": [
+    "Input source models and alpha have uncertainty; coefficient covariance is not available from published tables, so no confidence intervals or significance/equivalence test is possible.",
+    "Point predictions evaluated at hypothetical deviations with other centered covariates zero; actual joint morphology support not established.",
+    "Potential roots detected in selected trait window, not existence/absence over all trait space.",
+    "Source net predicted seed number is a pollination-fitness component, not measured viable offspring or predation-free fitness; female and bisexual phases differ in self-pollen possibility.",
+    "The source 2013 La Mancha cohort is included in 2021 study, not independent replication.",
+    "No own Cirsium fit or proof of causal tradeoff/functional equivalence.",
+    "Source paper already explains saturation and phase dependence; the new calculation is exploratory model geometry / finite change in a restricted slice."
+  ]
+}
