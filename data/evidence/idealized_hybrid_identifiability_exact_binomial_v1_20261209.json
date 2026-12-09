@@ -1,0 +1,180 @@
+{
+  "schema": "idealized_hybrid_identifiability_exact_binomial_v1",
+  "date": "2026-12-09",
+  "empirical_cirsium_genotypes": false,
+  "assumptions": [
+    "Diploid; independent unlinked biallelic markers; known and symmetric parental allele frequencies p_A=0.5-d/2 and p_B=0.5+d/2 at every locus.",
+    "F1 has one random allele from each parent; geographic midpoint is a panmictic population at allele frequency 0.5.",
+    "F2 is random mating among independent F1 gametes with free assortment; marginal genotypes have Hardy-Weinberg proportions at p=0.5. Under this restricted observation model F2 and midpoint are identical; this does not exclude real-world ancestry inference using linkage, allele frequencies, demographic and spatial information.",
+    "No allele-frequency estimation error, read-depth bias, missing data, paralogy, relatedness, or ascertainment. Not a power calculation or guaranteed AUC for any species."
+  ],
+  "formula": "H_F1=1/2+d^2/2; H_mid=H_F2=1/2; AUC=P(K_F1>K_mid)+0.5*P(K_F1=K_mid), K~Binomial(n,H)",
+  "rows": [
+    {
+      "parent_allele_frequency_difference": 0.1,
+      "n_independent_markers": 100,
+      "p_A": 0.45,
+      "p_B": 0.55,
+      "heterozygosity_F1": 0.505,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.5281513623886375,
+      "auc_F2_vs_midpoint": 0.4999999999999995
+    },
+    {
+      "parent_allele_frequency_difference": 0.1,
+      "n_independent_markers": 500,
+      "p_A": 0.45,
+      "p_B": 0.55,
+      "heterozygosity_F1": 0.505,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.5628020646821382,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.1,
+      "n_independent_markers": 1000,
+      "p_A": 0.45,
+      "p_B": 0.55,
+      "heterozygosity_F1": 0.505,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.5884591189838156,
+      "auc_F2_vs_midpoint": 0.49999999999999983
+    },
+    {
+      "parent_allele_frequency_difference": 0.1,
+      "n_independent_markers": 5000,
+      "p_A": 0.45,
+      "p_B": 0.55,
+      "heterozygosity_F1": 0.505,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.6914613609830342,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.2,
+      "n_independent_markers": 100,
+      "p_A": 0.4,
+      "p_B": 0.6,
+      "heterozygosity_F1": 0.52,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.611248262070038,
+      "auc_F2_vs_midpoint": 0.4999999999999995
+    },
+    {
+      "parent_allele_frequency_difference": 0.2,
+      "n_independent_markers": 500,
+      "p_A": 0.4,
+      "p_B": 0.6,
+      "heterozygosity_F1": 0.52,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.7364656974143498,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.2,
+      "n_independent_markers": 1000,
+      "p_A": 0.4,
+      "p_B": 0.6,
+      "heterozygosity_F1": 0.52,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.8144951930048778,
+      "auc_F2_vs_midpoint": 0.49999999999999983
+    },
+    {
+      "parent_allele_frequency_difference": 0.2,
+      "n_independent_markers": 5000,
+      "p_A": 0.4,
+      "p_B": 0.6,
+      "heterozygosity_F1": 0.52,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.9772795678422339,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.4,
+      "n_independent_markers": 100,
+      "p_A": 0.3,
+      "p_B": 0.7,
+      "heterozygosity_F1": 0.5800000000000001,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.8719021211700976,
+      "auc_F2_vs_midpoint": 0.4999999999999995
+    },
+    {
+      "parent_allele_frequency_difference": 0.4,
+      "n_independent_markers": 500,
+      "p_A": 0.3,
+      "p_B": 0.7,
+      "heterozygosity_F1": 0.5800000000000001,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.9944805928272852,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.4,
+      "n_independent_markers": 1000,
+      "p_A": 0.3,
+      "p_B": 0.7,
+      "heterozygosity_F1": 0.5800000000000001,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.9998375754227466,
+      "auc_F2_vs_midpoint": 0.49999999999999983
+    },
+    {
+      "parent_allele_frequency_difference": 0.4,
+      "n_independent_markers": 5000,
+      "p_A": 0.3,
+      "p_B": 0.7,
+      "heterozygosity_F1": 0.5800000000000001,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.9999999999999987,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.6,
+      "n_independent_markers": 100,
+      "p_A": 0.2,
+      "p_B": 0.8,
+      "heterozygosity_F1": 0.6799999999999999,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.9954460476704273,
+      "auc_F2_vs_midpoint": 0.4999999999999995
+    },
+    {
+      "parent_allele_frequency_difference": 0.6,
+      "n_independent_markers": 500,
+      "p_A": 0.2,
+      "p_B": 0.8,
+      "heterozygosity_F1": 0.6799999999999999,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 0.999999997356012,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    },
+    {
+      "parent_allele_frequency_difference": 0.6,
+      "n_independent_markers": 1000,
+      "p_A": 0.2,
+      "p_B": 0.8,
+      "heterozygosity_F1": 0.6799999999999999,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 1,
+      "auc_F2_vs_midpoint": 0.49999999999999983
+    },
+    {
+      "parent_allele_frequency_difference": 0.6,
+      "n_independent_markers": 5000,
+      "p_A": 0.2,
+      "p_B": 0.8,
+      "heterozygosity_F1": 0.6799999999999999,
+      "heterozygosity_midpoint_HWE": 0.5,
+      "auc_F1_vs_midpoint": 1,
+      "auc_F2_vs_midpoint": 0.5000000000000004
+    }
+  ],
+  "validation": [
+    "16 grid rows",
+    "binomial probability mass=1",
+    "identical distributions AUC=0.5",
+    "selected AUC independently checked against first tool calculation"
+  ]
+}

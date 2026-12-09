@@ -1,0 +1,205 @@
+{
+  "schema": "radfirst_natural_contrast_public_audit_v1",
+  "audit_date": "2026-12-09",
+  "source_repo": "zuizui0223/EAzami",
+  "source_ref": "c9870e91604ed1514344ddc8f765eae5237dbf27",
+  "sources": {
+    "tree": {
+      "path": "data/evidence/japan38_comp1061_primary_tree_v1.nwk",
+      "blob_sha": "051b3e460dff97830c6e73539a6511c198235e4a"
+    },
+    "map": {
+      "path": "data/evidence/japan38_comp1061_concept_map_v1.csv",
+      "blob_sha": "cc093a8e0269b5dfe8086f938c3f29c9e02a9866"
+    },
+    "seed": {
+      "path": "data/evidence/japan38_nmns_capitulum_trait_seed_v1.csv",
+      "blob_sha": "c4da867491e913119d78e4b07df800965a0f021d"
+    },
+    "ext": {
+      "path": "data/evidence/japan38_nmns_capitulum_trait_seed_extension_v2.csv",
+      "blob_sha": "346381eeb1326c654cec22888467eb446ab058dd"
+    },
+    "cyto": {
+      "path": "data/evidence/japan38_existing_cytotype_meta_v1.csv",
+      "blob_sha": "db9311944672bd55f3c8bef9571c26bb670de9e3"
+    }
+  },
+  "tip_count": 40,
+  "trait_concepts": 24,
+  "frozen_cytotype_concepts": 9,
+  "focal_contrasts": [
+    {
+      "type": "DIPLOID_HYBRID_CONTACT_CANDIDATE",
+      "ids": [
+        "JPN_34",
+        "JPN_30"
+      ],
+      "external": "https://www.kahaku.go.jp/research/db/botany/azami/detail.html?no=7",
+      "parent_cytotype_from_authority": [
+        2,
+        2
+      ],
+      "reason": "Natural hybrid-like head size and spine/gland combinations reported, not genotyped. JPN34 taxon-level 2x added from source page, not an individual call.",
+      "trait_notes": [
+        "upward; appressed; geographic stickiness polymorphism",
+        "downward; ascending; nonsticky"
+      ],
+      "parent_sources": [
+        "https://www.kahaku.go.jp/research/db/botany/azami/detail.html?no=7",
+        "https://www.kahaku.go.jp/research/db/botany/azami/detail.html?no=60"
+      ],
+      "taxa": [
+        "Cirsium microspicatum Nakai",
+        "Cirsium yezoense (Maxim.) Makino"
+      ],
+      "frozen_taxon_ploidy": [
+        null,
+        2
+      ],
+      "frozen_trait_records": [
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "unknown",
+          "stickiness": "unknown"
+        },
+        {
+          "orientation": "downward_or_nodding",
+          "phyllary": "ascending",
+          "stickiness": "nonsticky_or_nearly_nonsticky"
+        }
+      ],
+      "distance_substitutions_per_site": 0.0092236382,
+      "mrca_support_label": "76.9/32",
+      "immediate_sister": false
+    },
+    {
+      "type": "DIPLOID_SAME_ORIENTATION_POSTURE_DIFFERENCE",
+      "ids": [
+        "JPN_30",
+        "JPN_36"
+      ],
+      "reason": "Both described 2x, downward typical and nonsticky; phyllary posture ascending vs appressed. Low node support; not a matched sister contrast. JPN36 has local upright forms.",
+      "taxa": [
+        "Cirsium yezoense (Maxim.) Makino",
+        "Cirsium sieboldii Miq."
+      ],
+      "frozen_taxon_ploidy": [
+        2,
+        2
+      ],
+      "frozen_trait_records": [
+        {
+          "orientation": "downward_or_nodding",
+          "phyllary": "ascending",
+          "stickiness": "nonsticky_or_nearly_nonsticky"
+        },
+        {
+          "orientation": "downward_or_nodding",
+          "phyllary": "appressed",
+          "stickiness": "nonsticky_or_nearly_nonsticky"
+        }
+      ],
+      "distance_substitutions_per_site": 0.0123177231,
+      "mrca_support_label": "53.6/39",
+      "immediate_sister": false
+    },
+    {
+      "type": "DIFFERENT_PLOIDY_SISTER_SAME_ORIENTATION",
+      "ids": [
+        "JPN_03",
+        "JPN_05"
+      ],
+      "reason": "2x/6x tip records, both upward; other traits not jointly scored in frozen seed. Not a demonstrated genome-duplication event.",
+      "taxa": [
+        "Cirsium alpicola Nakai",
+        "Cirsium aomorense Nakai"
+      ],
+      "frozen_taxon_ploidy": [
+        6,
+        2
+      ],
+      "frozen_trait_records": [
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "ascending",
+          "stickiness": "nonsticky_or_nearly_nonsticky"
+        },
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "unknown",
+          "stickiness": "unknown"
+        }
+      ],
+      "distance_substitutions_per_site": 0.0084266734,
+      "mrca_support_label": "100/100",
+      "immediate_sister": true
+    },
+    {
+      "type": "STICKINESS_SISTER",
+      "ids": [
+        "JPN_06",
+        "JPN_15"
+      ],
+      "reason": "Nonsticky vs sticky, both upward. Ploidy unknown for JPN15 in frozen cytotype table.",
+      "taxa": [
+        "Cirsium dipsacolepis Matsum.",
+        "Cirsium lineare (Thunb.) Sch.Bip."
+      ],
+      "frozen_taxon_ploidy": [
+        2,
+        null
+      ],
+      "frozen_trait_records": [
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "spreading_or_recurved",
+          "stickiness": "nonsticky_or_nearly_nonsticky"
+        },
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "unknown",
+          "stickiness": "sticky"
+        }
+      ],
+      "distance_substitutions_per_site": 0.0137472578,
+      "mrca_support_label": "100/100",
+      "immediate_sister": true
+    },
+    {
+      "type": "OHARAME_TAXONOMY_TEST",
+      "ids": [
+        "JPN_14",
+        "JPN_34"
+      ],
+      "reason": "Historically treated as variety, not immediate sisters on this reconstruction; check public sample identity and replicate. Actual parent cytotypes not both verified. C. kiotoense orientation variable.",
+      "external": "https://www.kahaku.go.jp/research/db/botany/azami/detail.html?no=38",
+      "taxa": [
+        "Cirsium kiotoense (Kitam.) Kadota",
+        "Cirsium microspicatum Nakai"
+      ],
+      "frozen_taxon_ploidy": [
+        null,
+        null
+      ],
+      "frozen_trait_records": [
+        null,
+        {
+          "orientation": "upward_or_erect",
+          "phyllary": "unknown",
+          "stickiness": "unknown"
+        }
+      ],
+      "distance_substitutions_per_site": 0.0392494077,
+      "mrca_support_label": "100/100",
+      "immediate_sister": false
+    }
+  ],
+  "limits": [
+    "Public single-tree descriptive screen, no RAD, new specimens or current contact site verification.",
+    "Patristic distance is sum of ML tree branches (substitutions/site), not divergence time, genome distance or admixture estimate.",
+    "Support is node label from public reconstruction (SH-aLRT/UFBoot), not evidence of hybridization.",
+    "New authority details used only for focal routing, not silently incorporated into EAzami V10.",
+    "No causal ploidy effect, adaptation, independent transition or gene flow inferred."
+  ]
+}
