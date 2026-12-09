@@ -1,5 +1,7 @@
 # RAD-first natural contrasts: from taxonomic puzzle to an ecological test (2026-12-09)
 
+> **2026-12-09 follow-up:** [Existing Japanese MIG-seq evidence and the contact-ancestry identifiability gate](RAD_FIRST_CONTACT_ANCESTRY_IDENTIFIABILITY_20261209.md) is now required before interpreting the contact as a two-parent hybrid zone. JP17K07524 reported geographically structured variation in subsection Reflexae; the parent-reference distinction must be independently tested. The five-pair tree screen below remains descriptive. The idealized marker-information calculation does not provide empirical Cirsium evidence.
+
 ## One question, not another catalogue of traits
 
 When genomes mix, which parts of a reproductive phenotype can cross species boundaries independently, and which remain coupled? In Cirsium, a natural contact zone can supply the missing combinations of head orientation and protective envelope, letting us test whether phenotypic coupling is retained despite genomic mixing.
