@@ -1,0 +1,110 @@
+{
+  "method": "Independent convex sum-of-exponentials solution: split interval at analytic minimum, then bisection of monotone intervals. Same rounded published point estimates; not independent biological data.",
+  "comparison": [
+    {
+      "cohort": "LM2006",
+      "analytic_roots": [],
+      "prior_roots": [],
+      "pass": true,
+      "sensitivity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "LM2007",
+      "analytic_roots": [
+        0.04107258949948206
+      ],
+      "prior_roots": [
+        0.041072589499481685
+      ],
+      "pass": true,
+      "sensitivity": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "PM2006",
+      "analytic_roots": [],
+      "prior_roots": [],
+      "pass": true,
+      "sensitivity": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "PM2007",
+      "analytic_roots": [
+        0.011197227274544613
+      ],
+      "prior_roots": [
+        0.011197227274544627
+      ],
+      "pass": true,
+      "sensitivity": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "cohort": "PA2014",
+      "analytic_roots": [
+        -0.06799203175294624,
+        0.07468719364169513
+      ],
+      "prior_roots": [
+        -0.06799203175294621,
+        0.07468719364169513
+      ],
+      "pass": true,
+      "sensitivity": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "cohort": "PV2014",
+      "analytic_roots": [],
+      "prior_roots": [],
+      "pass": true,
+      "sensitivity": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "PV2015",
+      "analytic_roots": [],
+      "prior_roots": [],
+      "pass": true,
+      "sensitivity": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "HZ2015",
+      "analytic_roots": [],
+      "prior_roots": [],
+      "pass": true,
+      "sensitivity": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "all_match": true,
+  "gain_check": 26.41731478831463,
+  "all_8_cohorts": true
+}
